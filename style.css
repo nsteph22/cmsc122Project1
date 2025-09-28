@@ -1,0 +1,23 @@
+body {
+    background-image: url("Images/IMG_1522.PNG"); 
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+h1{
+    
+    color: black;
+}
+
+h5{
+    
+    color: rgba(96, 129, 125, 0.666)
+}
+
+hr{
+   border-top: 0;
+    height: 2px;
+    border-color: rgb(247, 243, 212);
+}
+
+

@@ -1,0 +1,21 @@
+body {
+    background-image: url("Images/IMG_1523.PNG"); 
+    background-attachment: fixed;
+    background-size: cover;
+}
+/*im not sure why tehre is like an extra broder around the border im not sure how to fix it, it looks funny*/
+table{
+    border-style: none;
+    border-bottom: none;
+    border-color: rgb(255, 233, 121);
+    border-radius: 20px;
+    border-style:none;
+}
+/* chnages colors of the defchat, testing diffent codes to see what they do*/
+dl{
+    color: rgb(226, 137, 220);
+    font-size: larger;
+    font-variant: small-caps;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+    
